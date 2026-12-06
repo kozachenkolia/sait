@@ -1,0 +1,47 @@
+body{
+    background-color: rgb(219, 241, 175);
+}
+p{
+    text-align: center;
+    font-size: 60px;
+    color: black;
+    background-color: antiquewhite;
+}
+table{
+    border: 7px double rgb(139, 0, 127);
+    font-size: 25px;
+    width: 50%;
+ margin: auto;
+ border-collapse: collapse;
+}
+th,td{
+    border: 3px double rgb(139, 0, 23);
+    width: 25%;
+    height: 1cm;
+}
+tr:hover{
+    background-color: lightgray;
+}
+td:hover{
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 700;
+    font-size:1.2em;
+    background-image: url("https://media.tenor.com/lveDtTE8Ek8AAAAM/rainbow-swirls-relaxing.gif")
+}
+tr:nth-child(odd){
+    background-color: lightsalmon;
+ }
+ tr:nth-child(even){
+    background-color: lightgoldenrodyellow;
+ }
+.s1{
+    color: white;
+    vertical-align: bottom;
+    text-align: right;
+}
+caption{
+    font-size:2em;
+    text-transform: uppercase;
+    background: linear-gradient( to left,red,orange,yellow,green,blue,indigo, violet);
+}

@@ -1,0 +1,44 @@
+body{
+    background-color: aquamarine;
+    background-image: url("https://wallpaperaccess.com/cute-gif");
+background-size: 200px;
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+    background-attachment: fixed;
+}
+p{
+    font-size: 0.8in;
+    color: plum;
+    background-image: url("https://i.pinimg.com/originals/ce/9f/c7/ce9fc791004e5fe495ad73c0af6919b6.gif");
+}
+div(
+width:400px
+height:400px
+)
+#d1(
+    
+)
+
+
+#d2{
+    border-width: 30px;
+    border-style: solid;
+    border-image: linear-gradient(45deg,brown,white) 30;
+    background-image: linear-gradient(rgba(0,0,255,0.5),rgba(255,255,0,0.5)), url("../images/nature-3082832_1280.jpg") ;
+    background-size: cover;
+}
+
+    <img id="img1" src="https://i0.wp.com/picjumbo.com/wp-content/uploads/abstract-modern-futuristic-3d-website-background-free-image.jpeg" alt="picture">
+
+#img2{
+    width: 400px;
+     border-width:30px;
+    border-style:solid;
+    border-image:repeating-linear-gradient(45deg, green10%,lime 20%) 30;
+    box-shadow:blue 0px 0px 0px 2px inset, rgb(255, 255, 255) 10px -10px 0px -3px, rgb(31, 193, 27) 10px -10px, rgb(255, 255, 255) 20px -20px 0px -3px, rgb(255, 217, 19) 20px -20px, rgb(255, 255, 255) 30px -30px 0px -3px, rgb(255, 156, 85) 30px -30px, rgb(255, 255, 255) 40px -40px 0px -3px, rgb(255, 85, 85) 40px -40px;
+}
+
+
+
+
+
